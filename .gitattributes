@@ -1,3 +1,4 @@
 origin.tar.gz filter=lfs diff=lfs merge=lfs -text
 medium/*.tar.gz filter=lfs diff=lfs merge=lfs -text
 medium_obfuscated.tar.gz filter=lfs diff=lfs merge=lfs -text
+high_malicious/*.tar.gz filter=lfs diff=lfs merge=lfs -text
