@@ -1,5 +1,0 @@
-Source: high_obfuscated.tar.gz
-Selection: regular .js files under Malicious/ only
-Files: 38902
-Archives: 3
-Content SHA-256: f5f77fddb2020c50088a738ada576e5071cf390f77a91637227130a8449d6821
